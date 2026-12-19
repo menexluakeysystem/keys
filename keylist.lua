@@ -3,11 +3,11 @@
 -- max_devices = 20 (matlab 20 phones mein chalegi)
 
 return {
-    ["QUARTER"] = {
+    ["MENEX7DAYPREMİUMKEY"] = {
         type = "VIP",
-        expiry = "2027-12-31",
+        expiry = "2026-12-26",
         valid = true,
-        max_devices = 20,
+        max_devices = 3,
         SLOT = "1"
     },
     ["DEMO123"] = {
